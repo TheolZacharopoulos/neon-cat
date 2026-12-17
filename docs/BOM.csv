@@ -1,0 +1,26 @@
+Group,Qty,Part,Specification,Reference
+Core,1,Seeed Studio XIAO ESP32-C5,Headerless version with USB-C and two underside BAT pads,https://wiki.seeedstudio.com/xiao_esp32c5_getting_started/
+Core,1,Waveshare 1.3inch LCD Module,ST7789 240x240 SPI 45x31 mm PCB with 40x26 hole spacing and BL input,https://www.waveshare.com/1.3inch-lcd-module.htm
+Core,3,Omron B3F-1000,Momentary NO through-hole 6x6 mm body 4.3 mm overall above seat 6.5x4.5 terminal pitch,https://components.omron.com/us-en/products/switches/B3F
+Core,1,Murata PKM13EPYH4000-A0,Externally driven piezo sounder 4 kHz 12.6 mm diameter 6.9 mm body,https://www.murata.com/en-global/products/sound/sounder
+Core,1,330 ohm axial resistor,0.125 W or 0.25 W in series with piezo,
+Core,1,USB data cable,USB-C plug with overmould under 14 mm wide and 8.7 mm high or plug seated outside opening,
+Portable,1,Adafruit 1578 protected LiPo,Single cell 3.7 V 500 mAh 4.2 V full 29x36x4.75 mm JST-PH,https://www.adafruit.com/product/1578
+Portable,1,Adafruit 3814 JST-PH male pigtail,2 pin 2.0 mm pitch mating cable to board BAT pads,https://www.adafruit.com/product/3814
+Hardware,4,ST2 x 16 mm screws,2 mm nominal thread forming for plastic pan head OD <=4.2 height <=1.9 mm case,
+Hardware,4,ST2 x 4 mm screws,Same family pan head LCD mounting,
+Hardware,6,ST2 x 6 mm screws,Same family 2 switch carrier and 4 cell shield,
+Hardware,4,M2 flat washers,2.2 mm ID 4.5 mm OD 0.3 mm thick LCD PCB,
+Supplies,2 m,Flexible stranded insulated hookup wire,30 AWG OD <=1.1 mm tinned copper in multiple colours for logic and ground,
+Supplies,0.3 m,Heat shrink,1.5 and 2.5 mm diameters 2 to 1 shrink ratio for splices,
+Supplies,1 roll,Polyimide tape,6 mm wide electrical grade,
+Supplies,1 sheet,Bezel tape,0.15 to 0.25 mm double sided acrylic film 40x40 mm cut as strips,
+Supplies,2 strips,Cell mounting foam tape,1 mm thick nonconductive battery safe 5x20 mm each,
+Supplies,1 tube,Electronics grade neutral cure RTV,Noncorrosive silicone for side retention and strain relief,
+Supplies,1 set,Soldering consumables,0.5 mm electronics solder no-clean electronics flux IPA swabs braid and tip cleaner,
+Print,50 g,Neon green PETG,01 front and 02 rear,
+Print,20 g,Charcoal PETG,03 bezel two 04 caps 05 bridge 06 guard,
+Print,2 g,Amber PETG,One 04 cap for centre,
+Tools,1 set,Soldering station,Temperature controlled small chisel tip board clamp fume extraction eye protection heat resistant mat,
+Tools,1 set,Assembly tools,Digital multimeter fine insulated probes small driver matching screws tweezers flush cutters fine wire stripper calipers craft knife deburring tool pin vise and 1.7 mm bit,
+Tools,1 set,Printing and upload,FDM printer with 0.4 mm nozzle slicer computer Arduino IDE 2 internet access for initial board install,

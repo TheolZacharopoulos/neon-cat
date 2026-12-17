@@ -6,7 +6,7 @@ An offline virtual pet for the **Seeed Studio XIAO ESP32-C5**. A grey British Sh
 
 ## Build B02
 
-**[Start with the illustrated build manual](docs/Build.pdf)** · [Bill of materials](docs/BOM.csv) · [Wiring diagram](docs/Wiring.png) · [Print files](print) · [STEP model](model)
+**[Start with the illustrated build manual](docs/Build.pdf)** · [Bench checklist](docs/Bench.md) · [Bill of materials](docs/BOM.csv) · [Wiring diagram](docs/Wiring.png) · [Print files](print) · [STEP model](model)
 
 This is a digitally checked prototype. No physical assembly, electrical, runtime or print validation has been performed. Confirm the parts and clearances in the guide. Begin on USB with the battery disconnected. Never use the screws to force the housing shut.
 
@@ -52,3 +52,5 @@ python tools/art.py
 - [case.py](source/case.py) uses millimetres. Origin at the rear centre, +Y toward the top, +Z toward the player. The STEP includes simplified reference envelopes. Wires, pierced terminals, tape and fasteners are excluded. Exported STL files are in bed orientation.
 - [cat.js](source/cat.js) draws the scene at 80 × 80. The art script samples fifteen frames and exports five PNGs and a native RGB565 header. The firmware replaces the painted status strip with live values.
 - [Panel.h](firmware/NeonCat/Panel.h) controls SPI, colour order, panel inversion and rotation. [Pet.h](firmware/NeonCat/Pet.h) holds the simulation and [Ui.h](firmware/NeonCat/Ui.h) handles drawing. The interactive preview and manual are snapshots of B02.
+
+To regenerate the printable manual and standalone wiring image, install ReportLab and PyMuPDF and run `python tools/manual.py`. The [bench card](docs/Bench.md) gives soldering tips, clearance targets and an electrical checklist. The case is designed for low-profile direct wiring. Do not mount upright headers or the supplied LCD standoffs inside the shell.
