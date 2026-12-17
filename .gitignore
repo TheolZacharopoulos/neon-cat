@@ -1,0 +1,9 @@
+build/
+*.elf
+*.map
+*.bin
+*.log
+__pycache__/
+.venv/
+.DS_Store
+.vscode/
